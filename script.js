@@ -4,7 +4,7 @@ var CFG = {
   fecha: "2026-12-19T19:30:00-05:00",      // año-mes-díaTHH:MM con la zona del evento (Colombia = -05:00)
   zona: "America/Bogota",                  // zona horaria con la que se muestran fecha y hora
   fin: "2026-12-20T02:00:00-05:00",         // hora de cierre del evento (para el calendario)
-  confirmarAntes: "1 de diciembre",
+  confirmarAntes: "5 de diciembre",
   lugar: "Salón de Eventos Bellavista",
   direccion: "Cl. 16, Sincelejo, Sucre",     // texto que se muestra bajo el nombre del salón
   mapa: "https://maps.app.goo.gl/9JdFUy1NMCwYrjYS8", // enlace de Google Maps (si lo dejas vacío se busca por nombre y dirección)
@@ -40,8 +40,7 @@ $("lugar").textContent = CFG.lugar;
 $("direccion").textContent = CFG.direccion;
 $("tema").textContent = CFG.tituloMusica;
 $("mapa").href = CFG.mapa || "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(CFG.lugar + ", " + CFG.direccion);
-var mensaje = (invitado ? "¡Hola! Les escribe " + invitado + ". " : "¡Hola! ") +
-  "Confirmo mi asistencia a los 15 años de " + CFG.nombre + ". ¿Podrían indicarme cuál es mi cupo asignado?";
+var mensaje = "¡Hola! Mi nombre es: ______________________. Confirmo mi asistencia a los 15 años de " + CFG.nombre + ". ¿Podrían indicarme cuál es mi cupo asignado?";
 $("wa").href = "https://wa.me/" + CFG.whatsapp + "?text=" + encodeURIComponent(mensaje);
 
 
